@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+src/fonts/*.ttf
+review
+NOTES.md
+copy-*.md
+.DS_Store
+.impeccable
