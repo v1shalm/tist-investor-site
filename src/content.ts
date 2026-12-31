@@ -233,7 +233,7 @@ export const chapters: Chapter[] = [
             id: "hub",
             title: "Reviewing creator videos with brands",
             body: "The team uploads each creator's video edit, and AI scores six points like brand fit and script. Brands approve or request changes in their own view.",
-            media: wide("tool-hub", "Sign in to TIST campaigns as the team or as a brand", 1200, 593),
+            media: wide("tool-hub", "An AI review of a creator's video: not ready to post, 57 out of 100, with the fixes to make", 1726, 1504),
             bg: "#0F2A44",
             ink: "light",
           },
