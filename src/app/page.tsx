@@ -96,6 +96,7 @@ export default function Home() {
                 ))}
               </h2>
               <p className="opener-line">{c.intro}</p>
+              {c.strip && (
               <div className="strip" aria-hidden="true">
                 <div className="strip-track">
                   {[...c.strip, ...c.strip].map((m, i) => (
@@ -110,6 +111,7 @@ export default function Home() {
                   ))}
                 </div>
               </div>
+              )}
             </div>
             <div className="deck">
               {c.entries.map((e, i) => (

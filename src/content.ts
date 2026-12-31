@@ -24,7 +24,7 @@ export type Chapter = {
   title: string;
   intro: string;
   palette: "app" | "itra" | "admin";
-  strip: { src: string; wide?: boolean }[];
+  strip?: { src: string; wide?: boolean }[];
   entries: Entry[];
   also?: { title: string; items: { name: string; line: string }[] };
   groups: Group[];
@@ -64,7 +64,6 @@ export const chapters: Chapter[] = [
     title: "The creator app",
     intro: "TIST 2.0 is the app where creators manage their work with TIST, on iPhone and Android.",
     palette: "app",
-    strip: ["app-home", "app-payment-detail", "app-clutch-out", "app-invoice-tray", "app-notifications", "app-payments"].map((n) => ({ src: `/m/${n}.webp` })),
     entries: [
       {
         id: "campaigns",
@@ -115,7 +114,6 @@ export const chapters: Chapter[] = [
     title: "ITRA",
     intro: "ITRA is part of the TIST app. It studies a creator's reels and tells them what works and what to post next.",
     palette: "itra",
-    strip: ["itra-home", "itra-insights", "itra-strategies", "itra-deck", "itra-idea"].map((n) => ({ src: `/m/${n}.webp` })),
     entries: [
       {
         id: "insights",
